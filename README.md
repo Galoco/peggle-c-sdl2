@@ -46,3 +46,7 @@ peggle-c-sdl2-private/
 ```
 
 These files belong to the course and are not shared.
+
+## About this repository
+
+Claude (Anthropic's AI assistant) may appear in this repository's contributor list because it was used in 2026 to organize the files and prepare them for GitHub. The project work itself was done by the authors listed above.
